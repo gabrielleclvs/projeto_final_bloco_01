@@ -1,4 +1,11 @@
 import readlinesync = require("readline-sync")
+import Maquiagem = require("./src/model/Maquiagem");
+
+const p1 = new Maquiagem.Maquiagem(1, "Batom Matte", 29.9, "Batom");
+const p2 = new Maquiagem.Maquiagem(2, "Base Líquida", 59.9, "Base");
+
+p1.visualizar();
+p2.visualizar();
 
 let opcao: number;
 
