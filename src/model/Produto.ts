@@ -1,14 +1,15 @@
 export abstract class Produto {
-    protected id: number;
-    protected nome: string;
-    protected preco: number;
+    private id: number;
+    private nome: string;
+    private preco: number;
 
     constructor(id: number, nome: string, preco: number) {
         this.id = id;
         this.nome = nome;
         this.preco = preco;
     }
-     public getId(): number {
+
+    public getId(): number {
         return this.id;
     }
 
@@ -27,5 +28,11 @@ export abstract class Produto {
     public setPreco(preco: number): void {
         this.preco = preco;
     }
-     public abstract visualizar(): void;
+
+    public visualizar(): void {
+        console.log("\n------ PRODUTO ------");
+        console.log("ID: " + this.id);
+        console.log("Nome: " + this.nome);
+        console.log("Preço: R$ " + this.preco);
+    }
 }
